@@ -2,12 +2,8 @@
 
 A simple static website built while learning **Git** and deploying with **GitHub Pages**.
 
-## 🌐 Live Demo
+[live demo link](https://ry181064-netizen.github.io/my-first-site)
 
-
-```
-link[https://ry181064-netizen.github.io/my-first-site]
-```
 
 ## 📂 Project Structure
 
